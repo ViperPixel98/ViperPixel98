@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey folks, I'm ViperPixel98 🛠️
 
-<!--
-**ViperPixel98/ViperPixel98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer · TypeScript & Next.js
 
-Here are some ideas to get you started:
+**Spoken languages:** Learning Lithuanian & Malay
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**About me:** Web developer · TypeScript & Next.js.
+
+**Away from the keyboard:** Enjoys blogging and writing. Trying to keep the plants alive.
+
+**Off the clock:** My side projects have side projects.
+
+**Daily drivers:** Go & Docker, Perl, JavaScript & Node.js, Python & Django, Python, Go & Rust, Python & SQL, R
